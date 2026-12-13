@@ -1,0 +1,34 @@
+test_benchmark (test_extreme.ArchiveTests.test_benchmark) ... r01-zip: compressing 4,500 bytes
+r01-zip: 188 archive bytes; exact SHA256 match
+r01-xz: compressing 4,500 bytes
+r01-xz: 136 archive bytes; exact SHA256 match
+r01-extreme: compressing 4,500 bytes
+r01-extreme: 181 archive bytes; exact SHA256 match
+ok
+test_benchmark_wrong_hash (test_extreme.ArchiveTests.test_benchmark_wrong_hash) ... ok
+test_binary (test_extreme.ArchiveTests.test_binary) ... ok
+test_block_size_validation (test_extreme.ArchiveTests.test_block_size_validation) ... ok
+test_bounded_decompression (test_extreme.ArchiveTests.test_bounded_decompression) ... ok
+test_corruption (test_extreme.ArchiveTests.test_corruption) ... ok
+test_deflate (test_extreme.ArchiveTests.test_deflate) ... ok
+test_dictionary (test_extreme.ArchiveTests.test_dictionary) ... ok
+test_empty (test_extreme.ArchiveTests.test_empty) ... ok
+test_existing_output (test_extreme.ArchiveTests.test_existing_output) ... ok
+test_length_validation (test_extreme.ArchiveTests.test_length_validation) ... ok
+test_lzma (test_extreme.ArchiveTests.test_lzma) ... ok
+test_multiple_blocks (test_extreme.ArchiveTests.test_multiple_blocks) ... ok
+test_repeated_text (test_extreme.ArchiveTests.test_repeated_text) ... ok
+test_trailing_bytes (test_extreme.ArchiveTests.test_trailing_bytes) ... ok
+test_truncated (test_extreme.ArchiveTests.test_truncated) ... ok
+test_unicode (test_extreme.ArchiveTests.test_unicode) ... ok
+test_wrong_source_hash (test_extreme.ArchiveTests.test_wrong_source_hash) ... ok
+test_escape_every_byte (test_extreme.TransformTests.test_escape_every_byte) ... ok
+test_invalid_token (test_extreme.TransformTests.test_invalid_token) ... ok
+test_output_bound (test_extreme.TransformTests.test_output_bound) ... ok
+test_random_roundtrips (test_extreme.TransformTests.test_random_roundtrips) ... ok
+test_truncated_token (test_extreme.TransformTests.test_truncated_token) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.209s
+
+OK

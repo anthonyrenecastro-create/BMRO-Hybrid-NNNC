@@ -1,0 +1,12 @@
+r01-zip: compressing 2,399,542 bytes
+r01-zip: 124,566 archive bytes; exact SHA256 match
+r01-xz: compressing 2,399,542 bytes
+r01-xz: 113,452 archive bytes; exact SHA256 match
+r01-deflate: compressing 2,399,542 bytes
+r01-deflate: 124,559 archive bytes; exact SHA256 match
+r01-lzma: compressing 2,399,542 bytes
+r01-lzma: 113,553 archive bytes; exact SHA256 match
+r01-dictionary: compressing 2,399,542 bytes
+r01-dictionary: 76,009 archive bytes; exact SHA256 match
+r01-extreme: compressing 2,399,542 bytes
+r01-extreme: 76,009 archive bytes; exact SHA256 match

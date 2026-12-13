@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 5,
+  "source": "/tmp/tmp.fSam6RvlWB/sample.xml",
+  "source_bytes": 2399542,
+  "source_sha256": "1fa696a4284bded3715a6d00871cd7f0e2ebed880b8efd53222bf5f3db561711",
+  "supplied_sha256_checked": false,
+  "block_mib": 4,
+  "rounds": 1,
+  "methods": [
+    "zip",
+    "xz",
+    "deflate",
+    "lzma",
+    "dictionary",
+    "extreme"
+  ],
+  "verification": "restore-file and independent SHA256 reread",
+  "caching": "normal OS caching; method order rotates; no cache flushing",
+  "allocation_scope": "archive file only; excludes directory metadata, program/runtime, logs and restore staging",
+  "baselines": {
+    "zip": "single-member DEFLATE level 9",
+    "xz": "whole-file XZ/LZMA2 preset 7"
+  },
+  "contest": "not an official Hutter submission; decoder/runtime size and official limits not assessed"
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+native/apex90-native
+native/apex90-native.exe
+*.bht
+*.apx
+*.bhs
+run-*/

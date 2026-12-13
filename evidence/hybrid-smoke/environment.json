@@ -1,0 +1,10 @@
+{
+  "source": "/tmp/brmo-hybrid-smoke/test",
+  "sample_sha256": "3f35fd563513cbca157c7ce327f07b6097fd9a3eeed97a980cc1cfe6e17ead36",
+  "offset": 0,
+  "bytes": 8800,
+  "model_sha256": "e69bb3a63f0c3adc13a88c8948be14fd6f1adce7296175e7646297e3ad171785",
+  "exe_sha256": "c51b80bfcce28de6fb1a4760d180f7ff41736a1a63093923af0cc3823d3b731a",
+  "native_limit_bytes": 9000000000,
+  "native_cpu_count": 1
+}

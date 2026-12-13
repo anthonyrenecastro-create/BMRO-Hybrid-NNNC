@@ -1,0 +1,17 @@
+step=1 training_bpb=7.9808
+step=5 training_bpb=7.7894
+{
+  "corpus": "/tmp/brmo-hybrid-smoke/train",
+  "corpus_bytes": 9100,
+  "corpus_sha256": "67f4ac04eaabbf825ae20d7aa394f1baab628ca56a1022dfeeaf2b2bb0323498",
+  "weights_bytes": 17206,
+  "weights_sha256": "e69bb3a63f0c3adc13a88c8948be14fd6f1adce7296175e7646297e3ad171785",
+  "parameters": 17200,
+  "steps": 5,
+  "batch": 32,
+  "seed": 20261212,
+  "stride": 4,
+  "gate": 85,
+  "training_loss_bpb": 7.789418960821433,
+  "warning": "Approximate QAT training loss is not native coding performance; verify held-out data."
+}

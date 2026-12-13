@@ -1,0 +1,74 @@
+{
+  "source_bytes": 2399542,
+  "source_sha256": "1fa696a4284bded3715a6d00871cd7f0e2ebed880b8efd53222bf5f3db561711",
+  "all_exact": true,
+  "results": [
+    {
+      "method": "zip",
+      "trials": 1,
+      "all_exact": true,
+      "median_archive_bytes": 124566,
+      "median_allocated_bytes": 126976,
+      "median_write_seconds": 0.05419338700039589,
+      "median_read_seconds": 0.012208907000058389,
+      "archive_reduction_percent": 94.80875933824038,
+      "allocated_reduction_percent": 94.70832350506888
+    },
+    {
+      "method": "xz",
+      "trials": 1,
+      "all_exact": true,
+      "median_archive_bytes": 113452,
+      "median_allocated_bytes": 114688,
+      "median_write_seconds": 0.35738619799985827,
+      "median_read_seconds": 0.009522756000023946,
+      "archive_reduction_percent": 95.27193106017732,
+      "allocated_reduction_percent": 95.2204212303848
+    },
+    {
+      "method": "deflate",
+      "trials": 1,
+      "all_exact": true,
+      "median_archive_bytes": 124559,
+      "median_allocated_bytes": 126976,
+      "median_write_seconds": 0.05453168600024583,
+      "median_read_seconds": 0.007739840999875014,
+      "archive_reduction_percent": 94.8090510605774,
+      "allocated_reduction_percent": 94.70832350506888
+    },
+    {
+      "method": "lzma",
+      "trials": 1,
+      "all_exact": true,
+      "median_archive_bytes": 113553,
+      "median_allocated_bytes": 114688,
+      "median_write_seconds": 0.3556358050000199,
+      "median_read_seconds": 0.010999129000083485,
+      "archive_reduction_percent": 95.26772192360042,
+      "allocated_reduction_percent": 95.2204212303848
+    },
+    {
+      "method": "dictionary",
+      "trials": 1,
+      "all_exact": true,
+      "median_archive_bytes": 76009,
+      "median_allocated_bytes": 77824,
+      "median_write_seconds": 0.42508818799979053,
+      "median_read_seconds": 0.11265519400012636,
+      "archive_reduction_percent": 96.83235384085796,
+      "allocated_reduction_percent": 96.75671440633255
+    },
+    {
+      "method": "extreme",
+      "trials": 1,
+      "all_exact": true,
+      "median_archive_bytes": 76009,
+      "median_allocated_bytes": 77824,
+      "median_write_seconds": 1.0489063970003372,
+      "median_read_seconds": 0.11107038199997987,
+      "archive_reduction_percent": 96.83235384085796,
+      "allocated_reduction_percent": 96.75671440633255
+    }
+  ],
+  "note": "Archive and allocation metrics exclude runtime; not a contest score."
+}
