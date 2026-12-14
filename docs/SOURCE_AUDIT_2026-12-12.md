@@ -99,11 +99,6 @@ unimplemented, **U** = unsuitable for competition compression as-is.
   mechanism; **U** as a compression predictor — it predicts nothing; its
   value to Apex90 is at most state management, and current overhead argues
   against it in the hot loop.
-- **BlackBox recorder** (`services/accountability/blackbox-py/`): local
-  Ed25519-signed append-only ledger, verifier, attack tests. **Class D** for
-  provenance recording (94 passed / 2 skipped overall suite,
-  `results/atlantean_test_results.txt`); zero compression value, useful for
-  evidence discipline. Local/unwitnessed trust model.
 - **Checkpoints** (`checkpoints/demo-smoke.pt` 1,712,465 B,
   `demo-atlantean.pt` 2,726,594 B): smoke/integration artifacts only; not
   loaded in this audit. **Class U** as competition weights (synthetic-trained).
@@ -202,7 +197,6 @@ to compression and not activated.
 | Atlantean/SPI residual branch | I→U per-byte | Ablated; no benefit, large overhead |
 | pVRAM tiered memory / KV cache | I (U as predictor) | Parity proven; slower than recompute; field policy < LRU |
 | T3n field residuals (2.5B track) | I | Mechanics tests; untrained at scale; oversized for budget |
-| BlackBox ledger | D | Provenance only |
 | BRMO Flash Extreme | P (artifact exists, contents unaudited) | Zip in BRMO-Nexus; benchmark numbers unverified |
 | BRMO Project Apex v0.5 / Apex90 prior / BRMO-pVRAM v0.2.0 | P | Not found anywhere |
 | pVRAM E1–E48 original | P | Explicitly not supplied; E26/E38–E41/E46–E47 missing |
