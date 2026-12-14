@@ -1,0 +1,15 @@
+{
+  "corpus": "run/enwik8-train90m.bin",
+  "corpus_bytes": 90000000,
+  "corpus_sha256": "f8978bd9ca51fbea387d5145d310652ab39904bcbc8ab2647932c8c2e0539e64",
+  "weights_bytes": 17206,
+  "weights_sha256": "fb68a1bbfe6685de910b10e089717ae7444aac7d756e98d2e20f0f068c3ec9a8",
+  "parameters": 17200,
+  "steps": 2000,
+  "batch": 256,
+  "seed": 20261212,
+  "stride": 4,
+  "gate": 85,
+  "training_loss_bpb": 3.5978086069549136,
+  "warning": "Approximate QAT training loss is not native coding performance; verify held-out data."
+}
